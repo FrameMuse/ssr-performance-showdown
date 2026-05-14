@@ -11,7 +11,7 @@
   "dependencies": {
     "@fastify/static": "^7.0.4",
     "@marko/fastify": "^1.1.1",
-    "fastify": "^4.28.1",
+    "fastify": "^5.8.5",
     "marko": "^5.35.13"
   },
   "devDependencies": {

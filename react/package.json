@@ -11,7 +11,7 @@
   },
   "dependencies": {
     "@fastify/vite": "^6.0.7",
-    "fastify": "^4.28.1",
+    "fastify": "^5.8.5",
     "react": "19.0.0-rc-f90a6bcc-20240827",
     "react-dom": "19.0.0-rc-f90a6bcc-20240827",
     "ws": "^8.18.0"
