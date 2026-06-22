@@ -11,11 +11,11 @@
   "dependencies": {
     "@fastify/static": "^7.0.4",
     "@marko/fastify": "^1.1.1",
-    "fastify": "^4.28.1",
-    "marko": "^5.35.13"
+    "fastify": "^5.8.5",
+    "marko": "^5.38.36"
   },
   "devDependencies": {
     "@marko/vite": "^4.1.19",
-    "vite": "^5.4.2"
+    "vite": "^6.4.3"
   }
 }
